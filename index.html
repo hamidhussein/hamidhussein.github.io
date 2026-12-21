@@ -4,10 +4,14 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Hamid Hussain — AI Engineer &amp; Software Engineer</title>
-<meta name="description" content="Hamid Hussain — AI Engineer and Software Engineer building scalable intelligent systems: agentic AI, generative AI, machine learning, automation, and full-stack web apps. Islamabad, Pakistan." />
+<meta name="description" content="Hamid Hussain — AI Engineer and full-stack Software Engineer in Islamabad. Builds agentic AI and RAG systems, and production business platforms: dealer portals, real-estate platforms, CRMs and ERPs." />
+<meta name="author" content="Hamid Hussain" />
+<meta name="theme-color" content="#2f4bff" />
 <meta property="og:title" content="Hamid Hussain — AI Engineer &amp; Software Engineer" />
-<meta property="og:description" content="Building scalable intelligent systems — agentic AI, ML, automation, and full-stack web apps, shipped end to end." />
+<meta property="og:description" content="Agentic AI, RAG and production business platforms — dealer portals, real-estate platforms, CRMs and ERPs — shipped end to end." />
 <meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2315171c'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' font-weight='700' fill='%232f4bff' text-anchor='middle'%3Ehh%3C/text%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -283,6 +287,29 @@
     font-family:var(--mono);font-size:.76rem;color:var(--faint);
     border-top:1px solid var(--border);padding-top:14px;margin-top:auto;
   }
+  .product .top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;}
+  #work .product-grid{grid-template-columns:1fr;}
+  #work .product{padding:32px 34px;}
+  #work .product > p:not(.sub){max-width:78ch;}
+  #work .feat{grid-template-columns:repeat(4,1fr);}
+  @media (max-width:880px){ #work .feat{grid-template-columns:repeat(2,1fr);} #work .product{padding:26px;} }
+  @media (max-width:560px){ #work .feat{grid-template-columns:1fr;} }
+  .badge{
+    font-family:var(--mono);font-size:.7rem;letter-spacing:.04em;white-space:nowrap;
+    padding:3px 10px;border-radius:999px;display:inline-flex;align-items:center;gap:.6ch;
+  }
+  .badge::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;}
+  .badge.live{color:#167c3a;background:#e7f6ec;}
+  .badge.build{color:var(--accent);background:var(--accent-soft);}
+  .role-note{font-size:.9rem;color:var(--ink);margin:0;padding:12px 14px;
+    background:var(--tint);border-radius:9px;}
+  .role-note b{font-weight:600;}
+  .proj .links{display:flex;gap:16px;margin-top:12px;}
+  .proj .links a{font-family:var(--mono);font-size:.78rem;color:var(--accent);}
+  .proj .links a:hover{text-decoration:underline;text-underline-offset:3px;}
+  .exp ul{margin:0;padding-left:18px;color:var(--muted);font-size:.98rem;max-width:66ch;}
+  .exp li{margin-bottom:6px;}
+  .exp li b{color:var(--ink);font-weight:600;}
 
   /* ---- experience ---- */
   .exp{display:grid;grid-template-columns:180px 1fr;gap:20px;
@@ -408,14 +435,14 @@
     <a href="#top" class="brand"><span class="dot"></span>hamid.hussain</a>
     <nav class="nav-links" id="navLinks">
       <a href="#about">about</a>
-      <a href="#skills">skills</a>
+      <a href="#work">current work</a>
       <a href="#projects">projects</a>
-      <a href="#products">products</a>
       <a href="#experience">experience</a>
+      <a href="#skills">skills</a>
       <a href="#credentials">credentials</a>
       <a href="#contact" class="nav-cta">get in touch</a>
     </nav>
-    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">menu</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">menu</button>
   </div>
 </header>
 
@@ -427,11 +454,11 @@
       <div>
         <span class="path">~/whoami<span class="blink"></span></span>
         <h1>Hamid<br>Hussain<span class="accent">.</span></h1>
-        <p class="role-line">// <b>AI Engineer</b> | <b>Software Engineer</b> | Building Scalable Intelligent Systems.</p>
-        <p class="lead">I build AI-powered software that automates work, answers questions from your data, and turns raw information into decisions.</p>
+        <p class="role-line">// <b>AI Engineer</b> | <b>Full-Stack Software Engineer</b> | Building scalable intelligent systems.</p>
+        <p class="lead">I build AI systems and the business platforms they run inside: agentic and RAG pipelines, dealer portals, real-estate platforms, CRMs and ERPs that teams use every day.</p>
         <div class="btns">
-          <a href="#products" class="btn primary">See the products →</a>
-          <a href="#contact" class="btn ghost">Build something with me</a>
+          <a href="#work" class="btn primary">See current work →</a>
+          <a href="#contact" class="btn ghost">Get in touch</a>
         </div>
       </div>
       <div class="hero-right">
@@ -439,13 +466,13 @@
           <div class="term-bar"><i></i><i></i><i></i><span>hamid@dev ~ zsh</span></div>
           <div class="term-body">
             <div class="row"><span class="g">➜</span> <span class="b">~</span> whoami</div>
-            <div class="row out">hamid — ai engineer / software engineer</div>
+            <div class="row out">hamid — ai engineer / full-stack engineer</div>
             <div class="row"><span class="g">➜</span> <span class="b">~</span> cat stack.txt</div>
-            <div class="row out"><span class="y">python</span> · <span class="y">pytorch</span> · <span class="y">langgraph</span> · <span class="y">fastapi</span> · <span class="y">laravel</span></div>
+            <div class="row out"><span class="y">python</span> · <span class="y">langgraph</span> · <span class="y">fastapi</span> · <span class="y">laravel</span> · <span class="y">mysql</span></div>
+            <div class="row"><span class="g">➜</span> <span class="b">~</span> cat now.txt</div>
+            <div class="row out">youtech-portal · kashinvest · fuelpro@kfs</div>
             <div class="row"><span class="g">➜</span> <span class="b">~</span> ls ~/shipped</div>
-            <div class="row out">agentic-ai · rag-platforms · ml-pipelines · erp-products</div>
-            <div class="row"><span class="g">➜</span> <span class="b">~</span> ./run --scale intelligent-systems</div>
-            <div class="row out">status: <span class="g">shipped</span> · uptime: 3 yrs+</div>
+            <div class="row out">agentic-ai · rag-platforms · crm · erp · dealer-portals</div>
             <div class="row"><span class="g">➜</span> <span class="b">~</span> <span class="c">_</span><span class="blink" style="background:#28c840;"></span></div>
           </div>
         </div>
@@ -459,69 +486,96 @@
       <div class="sec-head reveal">
         <span class="path type-hover" tabindex="0">~/about</span>
         <h2>Engineering that survives contact with the real world.</h2>
-        <p>I care less about the demo and more about the system still working three months later — whether that's a model in production or a fuel station's daily close.</p>
+        <p>I care less about the demo and more about the system still working three months later, whether that's an AI agent in production or a fuel station's daily close.</p>
       </div>
       <div class="about-grid">
         <div class="reveal">
-          <p>I'm Hamid — an AI Engineer and Software Engineer who takes projects from idea to production: AI agents, RAG systems, chatbots, automation pipelines, and the full-stack apps that run them. I don't just prototype in a notebook; I ship things a team actually uses.</p>
-          <p>On the AI side I build LLM and agentic systems — RAG pipelines, multi-agent workflows, fine-tuned open models — along with classical ML for classification, anomaly detection, and time-series forecasting. On the data side I work in Python and SQL across scraping, cleaning, feature engineering, and model validation, turning raw information into decisions someone can act on.</p>
-          <p>I also build and ship business software. FuelPro and GasKhata are my own Laravel products: complete management systems that replace manual registers for fuel stations and LPG businesses. Alongside those, I revamp websites and web apps for other businesses and integrate AI into them — chatbots, automation, and AI features built into the product itself. Building things people pay for taught me more about requirements, edge cases, and support than any tutorial could.</p>
-          <p>Alongside that, I teach. I deliver Python and applied-AI instruction to 300+ students through Murabbi at NUST, and I've been teaching programming fundamentals since 2023.</p>
+          <p>I'm Hamid, a Software Engineering graduate (COMSATS) working across applied AI and full-stack engineering. I take systems from requirements to production: agentic workflows, RAG platforms, and the business software that has to keep accurate numbers every day.</p>
+          <p>At <b>Exagic</b> I build client platforms. <b>YouTech</b> is a dealer and back-office portal where I built the sales-rep commission engine and an integrated CRM. <b>KashInvest.ca</b> is a real-estate platform with live MLS listing sync, mortgage tools and SEO, and I'm building its companion lead-to-deal CRM. I also build <b>FuelPro</b>, my own fuel-station ERP, which runs daily operations at Khomer Filling Station (KFS).</p>
+          <p>On the AI side I build LLM and agentic systems: RAG pipelines, multi-agent orchestration, fine-tuned open models, and classical ML. My Vision Transformer research was published by Springer (ICET 2025).</p>
+          <p>I also teach. I deliver Python and applied-AI instruction to 300+ students through Murabbi at NUST, and I've taught programming since 2023.</p>
           <ul class="feat" style="grid-template-columns:1fr;gap:8px;margin-top:22px;padding-top:22px;border-top:1px solid var(--border);">
-            <li>RAG-based knowledge assistants trained on your own documents</li>
-            <li>AI customer support and sales chatbots</li>
+            <li>Business platforms: portals, CRMs and ERPs with real financial logic</li>
+            <li>RAG knowledge assistants built on your own documents</li>
             <li>Autonomous AI agents for multi-step workflows</li>
-            <li>Document analysis and intelligent search</li>
-            <li>Data scraping, cleaning, and analytics pipelines</li>
-            <li>AI features built into SaaS products</li>
+            <li>AI features and chatbots built into existing products</li>
+            <li>Data pipelines, integrations and third-party API sync</li>
           </ul>
         </div>
         <div class="facts reveal">
-          <div class="fact"><span class="k">role</span><span class="v">AI Engineer / Software Engineer</span></div>
-          <div class="fact"><span class="k">focus</span><span class="v">LLMs · ML in production</span></div>
-          <div class="fact"><span class="k">stack</span><span class="v">Python · PyTorch · FastAPI</span></div>
-          <div class="fact"><span class="k">also</span><span class="v">Laravel · PostgreSQL · Docker</span></div>
+          <div class="fact"><span class="k">role</span><span class="v">AI Engineer / Full-Stack Engineer</span></div>
+          <div class="fact"><span class="k">currently</span><span class="v">Software Engineer @ Exagic</span></div>
+          <div class="fact"><span class="k">ai stack</span><span class="v">Python · LangGraph · FastAPI</span></div>
+          <div class="fact"><span class="k">web stack</span><span class="v">Laravel · MySQL · Docker</span></div>
           <div class="fact"><span class="k">based in</span><span class="v">Islamabad, PK</span></div>
           <div class="fact"><span class="k">publication</span><span class="v">Springer ICET 2025</span></div>
-          <div class="fact"><span class="k">status</span><span class="v">Open to work</span></div>
+          <div class="fact"><span class="k">open to</span><span class="v">AI / full-stack roles · projects</span></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SKILLS -->
-  <section id="skills">
+  <!-- CURRENT WORK -->
+  <section id="work">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="path type-hover" tabindex="0">~/skills</span>
-        <h2>What I work with.</h2>
-        <p>A toolkit built around getting models and products from an idea to something running with real users on it.</p>
+        <span class="path type-hover" tabindex="0">~/current-work</span>
+        <h2>What I'm building now.</h2>
+        <p>Production platforms with real users, real money and real data. They're built in phases, with tests guarding each release.</p>
       </div>
-      <div class="skills-grid">
-        <div class="skill-card reveal">
-          <div class="n">Languages</div>
-          <ul><li>Python</li><li>SQL</li><li>JavaScript</li><li>PHP</li><li>Java · C++</li></ul>
-        </div>
-        <div class="skill-card reveal">
-          <div class="n">Data &amp; Analysis</div>
-          <ul><li>Pandas · NumPy</li><li>Exploratory data analysis</li><li>Statistical analysis · A/B testing</li><li>Feature engineering</li><li>Matplotlib · Tableau · Streamlit</li></ul>
-        </div>
-        <div class="skill-card reveal">
-          <div class="n">Machine Learning</div>
-          <ul><li>Scikit-learn · XGBoost · LightGBM</li><li>Classification · Regression</li><li>Anomaly detection</li><li>Time-series forecasting</li><li>Cross-validation · SHAP</li></ul>
-        </div>
-        <div class="skill-card reveal">
-          <div class="n">Deep Learning &amp; NLP</div>
-          <ul><li>PyTorch · TensorFlow</li><li>CNN · LSTM · Vision Transformer</li><li>BERT · RoBERTa</li><li>LLaMA · Mistral · Qwen</li><li>LoRA / QLoRA · PEFT</li></ul>
-        </div>
-        <div class="skill-card reveal">
-          <div class="n">Agentic AI &amp; RAG</div>
-          <ul><li>LangChain · LangGraph</li><li>Multi-agent systems</li><li>RAG pipelines · chunking</li><li>Qdrant · Pinecone · ChromaDB</li><li>Hugging Face · Groq · n8n</li></ul>
-        </div>
-        <div class="skill-card reveal">
-          <div class="n">Backend &amp; MLOps</div>
-          <ul><li>FastAPI · Flask · Django</li><li>Laravel · Vue.js</li><li>Docker · GitHub Actions · CI/CD</li><li>PostgreSQL · MySQL · Supabase</li><li>Model serving · ML APIs</li></ul>
-        </div>
+      <div class="product-grid">
+        <article class="product reveal">
+          <div class="top"><span class="kicker">Exagic · Client platform</span><span class="badge live">Live</span></div>
+          <h3>YouTech Portal</h3>
+          <p class="sub">Dealer ordering, commissions and CRM for a sports-goods distributor</p>
+          <p>A B2B portal where dealers browse stock, place orders, submit payments and track statements, while staff run the catalogue, purchasing, approvals, expenses and reporting.</p>
+          <p class="role-note"><b>My part:</b> I'm the lead developer on the newest modules. I designed and built the sales-rep commission engine end to end, then an integrated CRM that takes a dealer inquiry through quotation to a won order.</p>
+          <ul class="feat">
+            <li>Commission plans, rates &amp; returns</li>
+            <li>Rep cycles, settlements &amp; payouts</li>
+            <li>Commission ledger &amp; reconciliation</li>
+            <li>CRM: leads, dealers &amp; campaigns</li>
+            <li>Inquiries → quotations → orders</li>
+            <li>Role-based access &amp; security fixes</li>
+          </ul>
+          <div class="stackline">Laravel · MySQL · Spatie Permission · DataTables · PHPUnit · Playwright</div>
+        </article>
+
+        <article class="product reveal">
+          <div class="top"><span class="kicker">Exagic · Real estate</span><span class="badge live">Live · CRM in build</span></div>
+          <h3>KashInvest.ca</h3>
+          <p class="sub">Property platform and lead-to-deal CRM for an Ontario brokerage</p>
+          <p>A property search platform that syncs TRREB MLS listings, with mortgage tools, market data and SEO built in. Alongside it, I'm building a standalone CRM for a 20–30 agent team that takes leads from capture to firm deal and hands approved deals to the back office.</p>
+          <ul class="feat">
+            <li>TRREB listing sync, crash-safe locks</li>
+            <li>S3 image pipeline &amp; cleanup jobs</li>
+            <li>Mortgage &amp; affordability calculator</li>
+            <li>Government / CMHC rules in admin</li>
+            <li>SEO city &amp; neighbourhood pages</li>
+            <li>Market heatmap &amp; location search</li>
+            <li>CRM: Filament 5, queued lead intake</li>
+            <li>Signed webhooks &amp; versioned APIs</li>
+          </ul>
+          <div class="stackline">Laravel 13 · PHP 8.4 · Botble CMS · Filament 5 · MySQL · Redis · AWS S3 · Docker</div>
+        </article>
+
+        <article class="product reveal">
+          <div class="top"><span class="kicker">Own product · Fuel retail ERP</span><span class="badge live">Live at KFS</span></div>
+          <h3>FuelPro ERP</h3>
+          <p class="sub">Running daily operations at Khomer Filling Station (KFS)</p>
+          <p>FuelPro started as a replacement for manual registers. I've grown it into an ERP covering the full station cycle, from shift meter readings through stock, purchasing, cash and bank to dealer earnings and P&amp;L. Fuel prices sync automatically from OilPrices.pk, with a PSO fallback.</p>
+          <ul class="feat">
+            <li>Shift readings &amp; cash settlement</li>
+            <li>Dated stock ledger &amp; reconciliation</li>
+            <li>Purchase order → supplier payment</li>
+            <li>Cash, bank &amp; day closing</li>
+            <li>Earnings, P&amp;L &amp; payroll</li>
+            <li>Credit customers &amp; monthly bills</li>
+            <li>Automated fuel price updates</li>
+            <li>Audit log &amp; role permissions</li>
+          </ul>
+          <div class="stackline">PHP 8 · MySQL · MVC · 30+ database &amp; browser test suites, including concurrency tests</div>
+        </article>
       </div>
     </div>
   </section>
@@ -531,127 +585,100 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <span class="path type-hover" tabindex="0">~/projects</span>
-        <h2>Selected work.</h2>
-        <p>AI, ML, and software systems I've designed, built, and evaluated end to end.</p>
+        <h2>Selected AI work.</h2>
+        <p>Agentic, RAG and LLM systems I've designed, built and evaluated end to end.</p>
       </div>
       <div class="proj-list">
-        <a class="proj reveal" href="#contact">
+        <article class="proj reveal">
           <span class="idx">01</span>
           <span>
-            <h3>AgentGrid — Multi-Agent AI Platform <span class="arw">→</span></h3>
-            <p>A CustomGPT-style MVP for building and running AI agents: real-time agent interactions, dynamic workflow orchestration, and human-in-the-loop execution with Docker-based sandboxing for safe runs. Includes a Creator Studio and marketplace supporting third-party agent deployment, reviews, and transactions.</p>
+            <h3>AgentGrid — Multi-Agent AI Platform</h3>
+            <p>A CustomGPT-style platform for building and running AI agents, with real-time agent interactions, dynamic workflow orchestration, and human-in-the-loop execution in Docker sandboxes. It includes a Creator Studio and a marketplace for third-party agents, with reviews and transactions.</p>
             <div class="tags"><span class="tag">FastAPI</span><span class="tag">LangGraph</span><span class="tag">WebSockets</span><span class="tag">PostgreSQL</span><span class="tag">Qdrant</span><span class="tag">Docker</span></div>
           </span>
           <span class="year">2025</span>
-        </a>
-        <a class="proj reveal" href="#contact">
+        </article>
+        <article class="proj reveal">
           <span class="idx">02</span>
           <span>
-            <h3>LexAI — Tax &amp; Financial Intelligence Platform <span class="arw">→</span></h3>
-            <p>An AI platform for UAE taxation, accounting, and financial advisory that returns citation-backed, jurisdiction-aware answers through agentic workflows. The retrieval layer processes 1,000+ pages of unstructured documents via preprocessing, intelligent chunking, embeddings, vector search, and response validation, on a multi-tenant FastAPI + PostgreSQL backend.</p>
+            <h3>LexAI — Tax &amp; Financial Intelligence Platform</h3>
+            <p>An AI platform for UAE taxation, accounting and financial advisory. Agentic workflows return citation-backed, jurisdiction-aware answers. The retrieval layer processes 1,000+ pages of unstructured documents through preprocessing, chunking, embeddings, vector search and response validation, on a multi-tenant FastAPI + PostgreSQL backend.</p>
             <div class="tags"><span class="tag">FastAPI</span><span class="tag">LangGraph</span><span class="tag">RAG</span><span class="tag">Pinecone</span><span class="tag">Supabase</span><span class="tag">Docker</span></div>
           </span>
           <span class="year">2025</span>
-        </a>
-        <a class="proj reveal" href="#contact">
+        </article>
+        <article class="proj reveal">
           <span class="idx">03</span>
           <span>
-            <h3>Credit Card Fraud Detection System <span class="arw">→</span></h3>
-            <p>An end-to-end fraud pipeline comparing Logistic Regression, Random Forest, LightGBM, Isolation Forest, and Local Outlier Factor. Severe class imbalance handled with stratified cross-validation and decision-threshold optimisation, evaluated on precision, recall, F1, ROC-AUC, and confusion matrices — then shipped as a FastAPI prediction service with Docker and CI/CD.</p>
-            <div class="tags"><span class="tag">Python</span><span class="tag">Scikit-learn</span><span class="tag">LightGBM</span><span class="tag">FastAPI</span><span class="tag">GitHub Actions</span></div>
+            <h3>Agentic Book Writing Platform</h3>
+            <p>A mode-driven writing pipeline that generates a table of contents, refines it from feedback, drafts chapters and exports to PDF or DOCX. Uploaded sources are chunked and indexed in Qdrant and retrieved during generation. Jobs run asynchronously on Celery, with token-authenticated, owner-scoped APIs, compliance checks and run telemetry.</p>
+            <div class="tags"><span class="tag">Django REST</span><span class="tag">Celery</span><span class="tag">Redis</span><span class="tag">Qdrant</span><span class="tag">React 19</span><span class="tag">TypeScript</span></div>
+            <div class="links"><a href="https://github.com/hamidhussein/book-writing-agent" target="_blank" rel="noopener">source ↗</a></div>
           </span>
-          <span class="year">2025</span>
-        </a>
-        <a class="proj reveal" href="#contact">
+          <span class="year">2026</span>
+        </article>
+        <article class="proj reveal">
           <span class="idx">04</span>
           <span>
-            <h3>Retail Demand Forecasting &amp; Inventory Optimisation <span class="arw">→</span></h3>
-            <p>Forecasts product- and store-level demand from historical sales using gradient boosting and LSTM models, with calendar, lag, and rolling-window features engineered to capture seasonality and short-term trends. Forecasts feed economic order quantity, safety-stock, and reorder-point calculations in an interactive Streamlit dashboard.</p>
-            <div class="tags"><span class="tag">XGBoost</span><span class="tag">LightGBM</span><span class="tag">LSTM</span><span class="tag">SHAP</span><span class="tag">Streamlit</span></div>
+            <h3>GmailAI Assistant — Private Email Intelligence</h3>
+            <p>A desktop email assistant that syncs Gmail, sorts messages into 11 categories, drafts replies and recommends inbox cleanup. A hybrid pipeline routes between local and hosted models by confidence, backed by deterministic rules, OAuth 2.0, encrypted credential storage, audit logging and 33 automated tests.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">Flet</span><span class="tag">Gmail API</span><span class="tag">Ollama</span><span class="tag">SQLAlchemy</span></div>
+            <div class="links"><a href="https://github.com/hamidhussein/gmail_ai_agent" target="_blank" rel="noopener">source ↗</a></div>
           </span>
           <span class="year">2025</span>
-        </a>
-        <a class="proj reveal" href="#contact">
+        </article>
+        <article class="proj reveal">
           <span class="idx">05</span>
           <span>
-            <h3>GmailAI Assistant — Private Email Intelligence <span class="arw">→</span></h3>
-            <p>A desktop email assistant that syncs Gmail, classifies messages into 11 categories, drafts replies, and recommends inbox cleanup. Runs a hybrid inference pipeline across local and hosted models with confidence-based routing and deterministic rules, plus OAuth 2.0, encrypted credential storage, SQLite persistence, audit logging, and 33 passing automated tests.</p>
-            <div class="tags"><span class="tag">Python</span><span class="tag">Flet</span><span class="tag">Gmail API</span><span class="tag">Ollama</span><span class="tag">SQLAlchemy</span></div>
-          </span>
-          <span class="year">2025</span>
-        </a>
-        <a class="proj reveal" href="#contact">
-          <span class="idx">06</span>
-          <span>
-            <h3>Tourism Chatbot — LLM Fine-Tuning <span class="arw">→</span></h3>
-            <p>A regional tourism assistant for Gilgit-Baltistan built on a curated dataset of 4,000+ domain-specific QA pairs. Fine-tuned LLaMA 2 and Mistral with parameter-efficient LoRA and QLoRA, and benchmarked LLaMA 3, Mixtral, Qwen 2.5, BERT, and RoBERTa across NLP tasks using standardised evaluation.</p>
+            <h3>Tourism Chatbot — LLM Fine-Tuning</h3>
+            <p>A regional tourism assistant for Gilgit-Baltistan, built on a curated dataset of 4,000+ domain-specific QA pairs. I fine-tuned LLaMA 2 and Mistral with LoRA and QLoRA, then benchmarked LLaMA 3, Mixtral, Qwen 2.5, BERT and RoBERTa with standardised evaluation.</p>
             <div class="tags"><span class="tag">LLaMA 2/3</span><span class="tag">Mistral</span><span class="tag">PEFT</span><span class="tag">LoRA / QLoRA</span><span class="tag">Hugging Face</span></div>
           </span>
           <span class="year">2024</span>
-        </a>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- PRODUCTS -->
-  <section id="products">
+  <!-- SERVICES -->
+  <section id="services">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="path type-hover" tabindex="0">~/products</span>
-        <h2>Products I build — and systems I build for you.</h2>
-        <p>FuelPro and GasKhata are my own Laravel products, installed per company. Alongside them, I revamp websites and web apps and integrate AI — chatbots, automation, and AI features — into what businesses already run.</p>
+        <span class="path type-hover" tabindex="0">~/services</span>
+        <h2>Products and client work.</h2>
+        <p>Besides FuelPro, I build GasKhata for LPG dealers. I also take on a limited number of client projects: modernising web apps and building AI into them.</p>
       </div>
       <div class="product-grid">
         <article class="product reveal">
-          <div class="kicker">Management system · Laravel</div>
-          <h3>FuelPro Management System</h3>
-          <p class="sub">Complete digital solution for modern fuel stations</p>
-          <p>FuelPro turns traditional fuel station operations into a fully digital management system. It replaces manual registers and handles the daily work: fuel sales, purchases, inventory, customer records, supplier management, expenses, staff operations, and financial reporting. Owners and managers get one place to monitor performance, cut paperwork, and make decisions from accurate numbers.</p>
-          <ul class="feat">
-            <li>Fuel sales &amp; shift management</li>
-            <li>Purchase &amp; inventory tracking</li>
-            <li>Customer &amp; supplier management</li>
-            <li>Expense and payment records</li>
-            <li>Daily, weekly &amp; monthly reports</li>
-            <li>Digital ledger replacement</li>
-            <li>Business performance dashboard</li>
-            <li>Secure data management</li>
-          </ul>
-          <div class="stackline">Laravel · PHP · MySQL · Bootstrap — empowering fuel stations with smarter, faster operations</div>
-        </article>
-
-        <article class="product reveal">
-          <div class="kicker">ERP software · Laravel</div>
+          <div class="kicker">Own product · LPG retail</div>
           <h3>GasKhata</h3>
-          <p class="sub">LPG business management system</p>
-          <p>GasKhata is complete LPG warehouse and retail management software that replaces the traditional manual register with a digital record-keeping system. It handles cylinder inventory, purchases, sales, customers, suppliers, payments, expenses, and daily operations — giving dealers an organised way to keep accurate records and stay in control of the business.</p>
+          <p class="sub">LPG warehouse and retail management</p>
+          <p>Replaces the manual khata with digital records for cylinder inventory, purchases, sales, customers, suppliers, payments and expenses, so dealers keep accurate accounts and stay in control of stock and credit.</p>
           <ul class="feat">
-            <li>LPG cylinder inventory</li>
-            <li>Warehouse stock management</li>
+            <li>Cylinder &amp; warehouse stock</li>
             <li>Sales &amp; purchase records</li>
-            <li>Customer account management</li>
-            <li>Supplier management</li>
+            <li>Customer &amp; supplier accounts</li>
             <li>Cash, credit &amp; payment tracking</li>
             <li>Digital khata / ledger</li>
             <li>User &amp; staff management</li>
           </ul>
-          <div class="stackline">Laravel · PHP · MySQL — replace manual registers with smart business management</div>
+          <div class="stackline">Laravel · PHP · MySQL</div>
         </article>
 
         <article class="product reveal">
           <div class="kicker">Client service · Web &amp; AI</div>
-          <h3>Website &amp; Web App Revamps + AI Integration</h3>
+          <h3>Web App Revamps + AI Integration</h3>
           <p class="sub">Modernise what you have, then make it intelligent</p>
-          <p>I rebuild slow, dated, or hard-to-maintain websites and web apps into fast, modern systems — then integrate AI where it earns its place: a chatbot trained on your content, automated workflows, or AI features built into the product itself. One engagement covers the redesign, the engineering, and the AI layer, so you're not coordinating three vendors.</p>
+          <p>I rebuild slow or hard-to-maintain websites and web apps into fast, modern systems, then add AI where it earns its place: a chatbot trained on your content, automated workflows, or AI features inside the product. One engagement covers the redesign, the engineering and the AI layer.</p>
           <ul class="feat">
-            <li>Website &amp; web app redesign</li>
-            <li>Legacy code migration &amp; cleanup</li>
+            <li>Redesign &amp; legacy migration</li>
+            <li>Security &amp; performance fixes</li>
             <li>RAG chatbots on your content</li>
             <li>AI features built into your app</li>
             <li>Workflow &amp; process automation</li>
             <li>Ongoing support &amp; updates</li>
           </ul>
-          <div class="stackline">Laravel · Django · FastAPI · LangChain / LangGraph · Vue.js — scoped per client, one engagement end to end</div>
+          <div class="stackline">Laravel · Django · FastAPI · LangChain / LangGraph · Vue.js</div>
         </article>
       </div>
     </div>
@@ -663,16 +690,31 @@
       <div class="sec-head reveal">
         <span class="path type-hover" tabindex="0">~/experience</span>
         <h2>Where I've worked.</h2>
-        <p>Applied AI, data work, web engineering, and teaching. Full CV available on request.</p>
+        <p>Applied AI, full-stack engineering and teaching. Full CV available on request.</p>
       </div>
       <div class="reveal">
         <div class="exp">
+          <div class="when">Oct 2026 — Present</div>
+          <div>
+            <h3>Software Engineer</h3>
+            <div class="org">Exagic</div>
+            <ul>
+              <li><b>YouTech Portal:</b> lead developer on a Laravel dealer and back-office platform. Designed and built the sales-rep commission engine (plans, rates, returns, rep cycles, settlements, ledger and payouts) and an integrated CRM covering leads, dealers, inquiries, campaigns and quotations. Fixed critical security issues and added regression tests.</li>
+              <li><b>KashInvest.ca:</b> built the TRREB listing sync with crash-safe locking and an S3 media pipeline, a mortgage and affordability calculator with admin-managed government and CMHC rules, SEO city and neighbourhood pages, and visitor-location search.</li>
+              <li><b>Kashinvest CRM:</b> building a Laravel 13 / Filament 5 lead-to-deal CRM, integrated with the back office through versioned REST APIs and HMAC-signed webhooks.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="exp">
           <div class="when">Apr 2025 — Mar 2026</div>
           <div>
-            <h3>AI Engineer</h3>
-            <div class="org">Axeecom LLC · Remote</div>
-            <p>Architected agentic AI workflows and automation pipelines with LangChain and LangGraph, and built data and LLM pipelines that ingested, cleaned, structured, and routed unstructured business information through multi-stage analytical workflows.</p>
-            <p>Integrated models with external APIs and structured and unstructured data sources, using confidence-based routing to flag outputs needing fallback or human review. Evaluated pipeline output against business requirements, analysed failure cases, and worked with product and engineering to take solutions from prototype to production.</p>
+            <h3>Full Stack AI Engineer</h3>
+            <div class="org">Axeecom · Remote</div>
+            <ul>
+              <li>Architected agentic AI workflows, RAG systems and automation pipelines with LangChain and LangGraph.</li>
+              <li>Built data and LLM pipelines that ingested, cleaned and routed unstructured business information, with confidence-based routing to fallbacks or human review.</li>
+              <li>Worked with product and engineering to take AI web apps, backend services and REST APIs from prototype to production.</li>
+            </ul>
           </div>
         </div>
         <div class="exp">
@@ -680,8 +722,7 @@
           <div>
             <h3>Tech Fellow &amp; Coding Trainer</h3>
             <div class="org">Murabbi — NUST · Islamabad</div>
-            <p>Deliver Python, Scratch, and applied-AI instruction to 300+ students at Islamabad Model Colleges through practical, project-based learning aligned with national technology education standards.</p>
-            <p>Analyse assessment and cohort-performance data to refine lesson delivery and identify students who need targeted support.</p>
+            <p>Deliver Python, Scratch and applied-AI instruction to 300+ students at Islamabad Model Colleges through project-based learning aligned with national technology education standards, and use assessment data to target support.</p>
           </div>
         </div>
         <div class="exp">
@@ -689,7 +730,7 @@
           <div>
             <h3>IT Instructor</h3>
             <div class="org">The Excellence Academy · Gilgit</div>
-            <p>Taught programming fundamentals, data logic, and core computer science concepts through structured exercises, code review, and project-based assessment. Received the Best Teacher Award for improving student engagement and learning outcomes.</p>
+            <p>Taught programming fundamentals and core computer science through structured exercises, code review and project-based assessment. Received the Best Teacher Award.</p>
           </div>
         </div>
         <div class="exp">
@@ -697,15 +738,15 @@
           <div>
             <h3>Web Developer</h3>
             <div class="org">Technity Solutions · Gilgit</div>
-            <p>Built and maintained data-backed web applications in PHP, Laravel, and MySQL — relational schemas, queries, reporting features, and API integrations — translating stakeholder requirements into maintainable data models and production-ready features.</p>
+            <p>Built and maintained data-backed web applications in PHP, Laravel and MySQL, covering relational schemas, reporting features and API integrations, and turned stakeholder requirements into production features.</p>
           </div>
         </div>
         <div class="exp">
-          <div class="when">Dec 2022 — May 2023</div>
+          <div class="when">Dec 2022 — Mar 2023</div>
           <div>
             <h3>Software Engineering Intern</h3>
-            <div class="org">IT Department, Govt. of Gilgit-Baltistan</div>
-            <p>Contributed to government digital platforms including FMIS, the GB IT Department website, and Invest Gilgit-Baltistan, adding structured data collection and reporting functionality. Worked with senior developers on requirements analysis, relational database design, and feature delivery in PHP, Laravel, and MySQL.</p>
+            <div class="org">IT Department, Govt. of Gilgit-Baltistan · BEST4WEER</div>
+            <p>Contributed to government platforms including FMIS, the GB IT Department website and Invest Gilgit-Baltistan, working on requirements, database design and feature delivery in PHP, Laravel and MySQL.</p>
           </div>
         </div>
         <div class="exp">
@@ -713,8 +754,45 @@
           <div>
             <h3>Freelance Web Developer</h3>
             <div class="org">Self-employed · Remote</div>
-            <p>Designed and built responsive websites and e-commerce platforms with HTML, CSS, JavaScript, and WordPress, integrating third-party APIs and plugins, tuning performance and UI/UX, and providing ongoing technical support.</p>
+            <p>Designed and built responsive websites and e-commerce stores, integrating third-party APIs and plugins, tuning performance and UI/UX, and providing ongoing support.</p>
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="path type-hover" tabindex="0">~/skills</span>
+        <h2>What I work with.</h2>
+        <p>A toolkit for getting AI systems and business software from an idea to production with real users on it.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <div class="n">Agentic AI &amp; RAG</div>
+          <ul><li>LangChain · LangGraph</li><li>Multi-agent orchestration</li><li>RAG pipelines · chunking · evaluation</li><li>Qdrant · Pinecone · ChromaDB</li><li>n8n · Groq · Ollama</li></ul>
+        </div>
+        <div class="skill-card reveal">
+          <div class="n">LLMs &amp; Deep Learning</div>
+          <ul><li>PyTorch · TensorFlow</li><li>LLaMA · Mistral · Qwen</li><li>LoRA / QLoRA · PEFT</li><li>BERT · RoBERTa · Vision Transformer</li><li>Hugging Face</li></ul>
+        </div>
+        <div class="skill-card reveal">
+          <div class="n">Machine Learning &amp; Data</div>
+          <ul><li>Scikit-learn · XGBoost · LightGBM</li><li>Pandas · NumPy · SQL</li><li>Classification · forecasting</li><li>Anomaly detection · SHAP</li><li>Streamlit · Tableau</li></ul>
+        </div>
+        <div class="skill-card reveal">
+          <div class="n">Backend</div>
+          <ul><li>Laravel · Filament · Livewire</li><li>FastAPI · Django · Flask</li><li>REST APIs · signed webhooks</li><li>Queues · Celery · Redis</li><li>Role-based access control</li></ul>
+        </div>
+        <div class="skill-card reveal">
+          <div class="n">Data &amp; Infrastructure</div>
+          <ul><li>MySQL · PostgreSQL · Supabase</li><li>Docker · GitHub Actions</li><li>AWS S3 · Azure</li><li>Cron &amp; scheduled sync jobs</li><li>Backups &amp; safe migrations</li></ul>
+        </div>
+        <div class="skill-card reveal">
+          <div class="n">Frontend &amp; Quality</div>
+          <ul><li>JavaScript · TypeScript</li><li>React · Vue.js · Tailwind</li><li>PHPUnit · Pytest</li><li>Playwright browser tests</li><li>Python · PHP · Java · C++</li></ul>
         </div>
       </div>
     </div>
@@ -726,14 +804,14 @@
       <div class="sec-head reveal">
         <span class="path type-hover" tabindex="0">~/credentials</span>
         <h2>Research, education &amp; certifications.</h2>
-        <p>Published deep learning research, a software engineering degree, and continuing work in data analytics and AI.</p>
+        <p>Published deep learning research, a software engineering degree, and continuing work in data and AI.</p>
       </div>
       <div class="cred-grid">
         <div class="reveal">
           <div class="paper">
             <div class="venue">Springer · 3rd International Conference on Emerging Technologies (ICET), 2025</div>
             <h3>Brain Tumor Classification Using Vision Transformer</h3>
-            <p>A Vision Transformer model for classifying brain MRI scans across glioma, meningioma, pituitary, and no-tumor classes, outperforming the evaluated CNN baselines. Class imbalance was addressed with targeted data augmentation and weighted-loss training.</p>
+            <p>A Vision Transformer model that classifies brain MRI scans as glioma, meningioma, pituitary or no tumour, outperforming the CNN baselines evaluated. Class imbalance was handled with targeted data augmentation and weighted-loss training.</p>
             <div class="metrics">
               <div class="metric"><div class="num">97.58%</div><div class="lbl">classification accuracy</div></div>
               <div class="metric"><div class="num">93.66%</div><div class="lbl">macro-average F1</div></div>
@@ -743,21 +821,21 @@
           <div class="edu">
             <h3>BS in Software Engineering</h3>
             <div class="org">COMSATS University Islamabad — Abbottabad Campus · 2017 – 2021</div>
-            <p>Coursework: Artificial Intelligence · Database Management · Data Structures &amp; Algorithms · Software Construction · Object-Oriented Programming · Web Engineering · Design Patterns</p>
+            <p>Coursework: Artificial Intelligence · Data Structures &amp; Algorithms · Database Management · Software Construction · Object-Oriented Programming · Web Engineering · Design Patterns</p>
           </div>
           <div class="honours">
             <div>
               <ul>
-                <li>Youth Internship Program (BEST4WEER) — funded by Global Affairs Canada with AKRSP</li>
-                <li>EHSAAS Government Scholarship — merit-based, full undergraduate degree</li>
-                <li>Best Teacher Award — The Excellence Academy</li>
+                <li>EHSAAS Government Scholarship: merit-based, full undergraduate degree</li>
+                <li>Youth Internship Programme (BEST4WEER): Global Affairs Canada &amp; AKRSP</li>
+                <li>Best Teacher Award: The Excellence Academy</li>
               </ul>
             </div>
             <div>
               <ul>
-                <li>IT / Social Media Coordinator — Sahara Welfare Organization</li>
-                <li>Program Coordinator — Soft Society, COMSATS Abbottabad</li>
-                <li>Volunteer IT Teacher — USWA Public School</li>
+                <li>IT / Social Media Coordinator: Sahara Welfare Organization</li>
+                <li>Program Coordinator: Soft Society, COMSATS Abbottabad</li>
+                <li>Volunteer IT Teacher: USWA Public School</li>
               </ul>
             </div>
           </div>
@@ -766,32 +844,32 @@
         <div class="reveal">
           <div class="cert-list">
             <div class="cert">
+              <span class="t">Foundations: Data, Data, Everywhere<small>Google / Coursera · Oct 2026</small></span>
+              <a class="v" href="https://coursera.org/verify/A4Q6N5208SP4" target="_blank" rel="noopener">verify ↗</a>
+            </div>
+            <div class="cert">
               <span class="t">Google AI Essentials<small>Google / Coursera · Aug 2026</small></span>
               <a class="v" href="https://coursera.org/verify/KF03RUTTKZZC" target="_blank" rel="noopener">verify ↗</a>
+            </div>
+            <div class="cert">
+              <span class="t">Generative AI Application Developer<small>Pak Angels / Silicon Valley Partners</small></span>
+              <span class="v">Nov 2024</span>
+            </div>
+            <div class="cert">
+              <span class="t">High Impact Skills: Data Science &amp; AI (6 months)<small>SEECS-NUST &amp; IT Dept. Govt. of Gilgit-Baltistan</small></span>
+              <span class="v">Jun 2024</span>
             </div>
             <div class="cert">
               <span class="t">Foundations of Data Science<small>Google / Coursera · Dec 2023</small></span>
               <a class="v" href="https://coursera.org/verify/UXTPSCFXQ2F4" target="_blank" rel="noopener">verify ↗</a>
             </div>
             <div class="cert">
-              <span class="t">Google Advanced Data Analytics<small>Professional Certificate · Coursera</small></span>
-              <span class="v">in progress</span>
-            </div>
-            <div class="cert">
-              <span class="t">Google Data Analytics Certificate<small>Coursera · Python, SQL, Tableau &amp; R</small></span>
+              <span class="t">Google Data Analytics Professional Certificate<small>Google / Coursera · Python, SQL, Tableau &amp; R</small></span>
               <span class="v">completed</span>
             </div>
             <div class="cert">
-              <span class="t">Generative AI Application Developer<small>Pak Angels / Silicon Valley Partners</small></span>
-              <span class="v">Oct – Nov 2024</span>
-            </div>
-            <div class="cert">
-              <span class="t">High Impact Skills: Data Science &amp; AI<small>NUST</small></span>
-              <span class="v">Jun – Nov 2023</span>
-            </div>
-            <div class="cert">
-              <span class="t">Programming Essentials in Python<small>Cisco Academy &amp; openEDG Python Institute</small></span>
-              <span class="v">Jan – Mar 2022</span>
+              <span class="t">Programming Essentials in Python<small>Cisco Networking Academy &amp; OpenEDG Python Institute</small></span>
+              <span class="v">Mar 2022</span>
             </div>
           </div>
         </div>
@@ -805,25 +883,24 @@
       <div class="contact-lead reveal">
         <span class="path type-hover" tabindex="0">~/contact</span>
         <h2>Let's build something reliable.</h2>
-        <p>Open to AI and software engineering roles, collaborations, and client projects. Also happy to talk about deploying FuelPro or GasKhata, revamping your website or web app, or integrating an AI chatbot.</p>
+        <p>Open to AI and full-stack engineering roles, collaborations and client projects, including FuelPro or GasKhata deployments, web app revamps and AI integration.</p>
         <div class="socials">
           <a href="mailto:hamid.hsyn72@gmail.com"><span>Email</span><span class="ext">hamid.hsyn72@gmail.com ↗</span></a>
           <a href="tel:+923165094077"><span>Phone</span><span class="ext">+92 316 509 4077 ↗</span></a>
-          <!-- TODO: replace # with your real GitHub profile URL -->
-          <a href="#" target="_blank" rel="noopener"><span>GitHub</span><span class="ext">github ↗</span></a>
-          <!-- TODO: replace # with your real LinkedIn profile URL -->
-          <a href="#" target="_blank" rel="noopener"><span>LinkedIn</span><span class="ext">linkedin ↗</span></a>
+          <a href="https://github.com/hamidhussein" target="_blank" rel="noopener"><span>GitHub</span><span class="ext">github.com/hamidhussein ↗</span></a>
+          <!-- TODO: add LinkedIn once the profile URL is confirmed:
+          <a href="https://www.linkedin.com/in/YOUR-HANDLE" target="_blank" rel="noopener"><span>LinkedIn</span><span class="ext">linkedin ↗</span></a> -->
           <div class="fact-row" style="display:flex;justify-content:space-between;align-items:center;gap:14px;padding:15px 0;font-family:var(--mono);font-size:.88rem;color:var(--ink);"><span>Location</span><span style="color:var(--faint);">Islamabad, Pakistan</span></div>
         </div>
       </div>
       <form class="reveal" id="contactForm" novalidate>
         <div class="field">
           <label for="name">Name</label>
-          <input type="text" id="name" name="name" placeholder="Your name" required />
+          <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required />
         </div>
         <div class="field">
           <label for="email">Email</label>
-          <input type="email" id="email" name="email" placeholder="you@company.com" required />
+          <input type="email" id="email" name="email" placeholder="you@company.com" autocomplete="email" required />
         </div>
         <div class="field">
           <label for="message">Message</label>
@@ -838,7 +915,7 @@
 
 <footer class="site">
   <div class="wrap foot-inner">
-    <span>© <span id="yr"></span> Hamid Hussain — built with care.</span>
+    <span>© <span id="yr"></span> Hamid Hussain · Islamabad, Pakistan</span>
     <a href="#top">back to top ↑</a>
   </div>
 </footer>
